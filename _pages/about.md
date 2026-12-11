@@ -16,6 +16,7 @@ redirect_from:
   - Supervisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
   - Graduated in June 2024
+  - Undergraduate advisor: Professor Junxian He
   - Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
 
 ## Research Interests
