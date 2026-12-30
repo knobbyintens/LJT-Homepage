@@ -11,6 +11,8 @@ redirect_from:
 
 I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024.
 
+My research focuses on natural language processing and machine learning. My research interests include LLM Reasoning and Reinforcement Learning, Hallucination in Vision-Language Models (VLM), and LLM truthfulness and Interceptability.
+
 ## Academic Background
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024-Present. I am supervised by Professor Junxian He at the HKUST NLP Group; he also previously advised me during my undergraduate studies at SJTU.
